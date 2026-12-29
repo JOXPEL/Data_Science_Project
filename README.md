@@ -106,7 +106,7 @@ Adult-Income-Prediction/
 ├── README.md
 │
 ├── dataset/
-│   └── adult.data
+│   └── adult.csv
 │
 └── notebooks/
     └── machine_learning_project.ipynb
